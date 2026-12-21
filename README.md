@@ -6,7 +6,7 @@ Melancholy Dolphin · v0.1.3 · Windows x64 · VST3 / Standalone
 
 Metal Zoo is a high-gain guitar distortion pedal for black metal and war metal, with dual-stage clipping, sweepable mids and six optional effects.
 
-Metal Zoo 的双级削波和可扫频中频均衡受 BOSS MT-2 启发。从 Classic 开始，可以用 FROST 和 SWARM 把单轨轮拨铺成冷冽的声墙，或打开 WAR 和 BUNKER，让低音弦扫奏带上短促的空间回响。五只动物跟随拨弦力度演奏，踩下旁通时一起睡觉。
+Metal Zoo 的双级削波和可扫频中频均衡受 BOSS MT-2 启发。从 Classic 开始，可以用 FROST 和 SWARM 把单轨轮拨铺成冷冽的声墙，或打开 WAR 和 BUNKER，让低音弦扫奏带上短促的空间回响。
 
 ![Metal Zoo 的 Zoo Escape 预设和展开的 UNLEASH 面板](docs/Unleash.png)
 
@@ -32,7 +32,6 @@ Metal Zoo 的双级削波和可扫频中频均衡受 BOSS MT-2 启发。从 Clas
 - 9 个预设。LOW、MIDDLE、HIGH 各可调 ±15 dB，MID FREQ 对数扫频范围为 200 Hz 至 5 kHz。
 - UNLEASH 包含 FROST、SWARM、WAR、NECRO、FEEDBACK 和 BUNKER。详见[扩展效果说明](effect_plugins/MetalZoo/README.md#unleash)。
 - 支持单声道、立体声和 [14 个自动化参数](effect_plugins/MetalZoo/parameters.json)。OFF、4x、8x 和旁通保持 65 个采样点延迟。默认使用 4x。
-- 使用原创数字模型，未经实体 MT-2 逐台测量匹配。
 
 ## 从源码构建
 
