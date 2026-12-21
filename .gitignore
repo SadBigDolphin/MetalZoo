@@ -1,0 +1,8 @@
+/JUCE/
+/build/
+/.vs/
+/CMakeUserPresets.json
+*.user
+*.suo
+.DS_Store
+Thumbs.db
