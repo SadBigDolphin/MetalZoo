@@ -339,6 +339,7 @@ int main() try
     auto root=File::getCurrentWorkingDirectory();
     auto out=root.getChildFile("build/effect_plugins/MetalZoo");
     Processor p;
+    check(p.state.getRawParameterValue("oversampling")->load()==0, "Oversampling must start off");
     manifest(p,root.getChildFile("effect_plugins/MetalZoo/parameters.json"));
     partitions();
     effects();

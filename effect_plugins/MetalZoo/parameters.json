@@ -17,6 +17,6 @@
     {"id":"feedback","name":"Feedback","type":"float","min":0,"max":100,"step":0.1,"skew":1,"default":0,"unit":"%","description":"Increase resonant feedback and decay."},
     {"id":"bunker","name":"Bunker","type":"float","min":0,"max":100,"step":0.1,"skew":1,"default":0,"unit":"%","description":"Increase dark distorted room reflections."},
     {"id":"bypass","name":"Bypass","type":"bool","default":false,"description":"Pass the latency-compensated input."},
-    {"id":"oversampling","name":"Oversampling","type":"choice","choices":["Off","4x","8x"],"default":1,"description":"Set the oversampling factor for the main clipping circuit."}
+    {"id":"oversampling","name":"Oversampling","type":"choice","choices":["Off","4x","8x"],"default":0,"description":"Set the oversampling factor for the main clipping circuit."}
   ]
 }

@@ -26,7 +26,7 @@ inline constexpr Definition definitions[count] {
     {"feedback", "Feedback", 0, 100, .1f, 0, "%"},
     {"bunker", "Bunker", 0, 100, .1f, 0, "%"},
     {"bypass", "Bypass", 0, 1, 1, 0, ""},
-    {"oversampling", "Oversampling", 0, 2, 1, 1, ""}
+    {"oversampling", "Oversampling", 0, 2, 1, 0, ""}
 };
 inline constexpr const char* qualities[] {"Off","4x","8x"};
 using Settings = std::array<float,count>;

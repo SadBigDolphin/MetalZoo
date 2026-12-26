@@ -1,8 +1,8 @@
 # Metal Zoo
 
-Melancholy Dolphin · v0.1.3 · Windows x64 · VST3 / Standalone
+Melancholy Dolphin · v0.1.3-r2 · Windows x64 · VST3 / Standalone
 
-**[下载 Windows x64 发行包](https://github.com/SadBigDolphin/MetalZoo/releases/download/v0.1.3/MetalZoo-0.1.3-Windows-x64.zip)** · [发行说明](https://github.com/SadBigDolphin/MetalZoo/releases/tag/v0.1.3) · [使用与构建手册](effect_plugins/MetalZoo/README.md)
+**[下载 Windows x64 发行包](https://github.com/SadBigDolphin/MetalZoo/releases/download/v0.1.3-r2/MetalZoo-0.1.3-r2-Windows-x64.zip)** · [发行说明](https://github.com/SadBigDolphin/MetalZoo/releases/tag/v0.1.3-r2) · [使用与构建手册](effect_plugins/MetalZoo/README.md)
 
 Metal Zoo is a high-gain guitar distortion pedal for black metal and war metal, with dual-stage clipping, sweepable mids and six optional effects.
 
@@ -31,7 +31,7 @@ Metal Zoo 的双级削波和可扫频中频均衡受 BOSS MT-2 启发。从 Clas
 
 - 9 个预设。LOW、MIDDLE、HIGH 各可调 ±15 dB，MID FREQ 对数扫频范围为 200 Hz 至 5 kHz。
 - UNLEASH 包含 FROST、SWARM、WAR、NECRO、FEEDBACK 和 BUNKER。详见[扩展效果说明](effect_plugins/MetalZoo/README.md#unleash)。
-- 支持单声道、立体声和 [14 个自动化参数](effect_plugins/MetalZoo/parameters.json)。OFF、4x、8x 和旁通保持 65 个采样点延迟。默认使用 4x。
+- 支持单声道、立体声和 [14 个自动化参数](effect_plugins/MetalZoo/parameters.json)。OFF、4x、8x 和旁通保持 65 个采样点延迟。新实例默认 OFF，已有工程保留原设置。
 
 ## 从源码构建
 
